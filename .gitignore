@@ -1,0 +1,9 @@
+.gradle/
+build/
+.kotlin/
+.idea/
+local.properties
+*.apk
+
+# Reference screenshots of another app: kept on this computer only
+Screenshot_*.jpg
