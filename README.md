@@ -96,3 +96,7 @@ adb shell am broadcast -n com.mytraker.app.debug/com.mytraker.app.DemoDataReceiv
 
 This replaces everything in the demo app and never touches the real one. Remove it with
 `adb uninstall com.mytraker.app.debug`.
+
+## License
+
+[MIT](LICENSE)
