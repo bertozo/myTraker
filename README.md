@@ -54,8 +54,9 @@ suggested habits, and you can create your own. The app has light and dark themes
 
 ## Install
 
-There is no store version. Build the APK as shown below and install it on a phone with Android 8.0
-or newer.
+Download the APK from the [latest release](https://github.com/bertozo/myTraker/releases/latest) and
+open it on a phone with Android 8.0 or newer. Android asks you to allow installs from your browser
+or file manager the first time. There is no store version.
 
 Built with Kotlin, Jetpack Compose and Room. The charts are drawn directly on a Compose canvas,
 without a chart library.
